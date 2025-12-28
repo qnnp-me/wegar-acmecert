@@ -1,0 +1,13 @@
+{
+  "name": "wegar/acmecert",
+  "type": "library",
+  "license": "MIT",
+  "description": "Webman plugin wegar/acmecert",
+  "require": {
+  },
+  "autoload": {
+    "psr-4": {
+      "Wegar\\Acmecert\\": "src"
+    }
+  }
+}
